@@ -1,0 +1,68 @@
+# Site settings
+course_name: Deep Learning
+course_description: "This course is an introduction to modern deep learning. Students will explore core ideas like neural network foundations, CNNs, RNNs, Transformers, and generative models, while also getting hands-on experience training and evaluating models on real-world tasks. By the end, they will be equipped with both the intuition and practical skills needed to apply deep learning across different domains."
+
+course_semester: "Fall 1404 (2025)"
+
+baseurl: "" # the subpath of your site, e.g. /blog/
+url: "https://IUST-DeepLearning-4041.github.io/" # the base hostname & protocol for your site
+
+schoolname: "Iran University of Science and Technology (IUST)"
+schoolurl: "https://ce.iust.ac.ir/"
+#twitter_username: username 
+
+address: |
+    School of Computer Engineering
+    Iran University of Science and Technology
+    Tehran, Iran
+
+# Set your Google Analytics tracking ID (set up yours at http://www.google.com/analytics/)
+# google_analytics: UA-XXXXXXXX-X
+
+# Set your ClustrMaps ID (set up yours at http://www.clustrmaps.com/)
+# clustrmaps: BJm4TijpLW5G_cIduNR-mtJWySd1dzzVJHT4lAV8jqo
+# enable_clustrmaps_icon: true 
+# clustrmaps_id: 1c7l3
+
+### Do not change the followings unless you know what you are doing ###
+
+# Build settings
+markdown: kramdown
+
+# Other options
+permalink: blog/:year/:month/:title
+excerpt_separator: "<!--more-->"
+
+include: ['_images', '_css']
+exclude: ['develop']
+
+dateformat: "%m/%d/%Y"
+
+future: true
+collections:
+    events:
+        output: true
+    lectures:
+        output: true
+    assignments:
+        output: true
+    announcements:
+        output: false
+    homeworks:
+        output: false
+
+
+defaults:
+  - scope:
+      path: ""
+      type: "assignments"
+    values:
+      layout: "assignment"
+## shashank
+  - scope:
+      path: ""
+      type: "homeworks"
+    values: 
+      layout: "homework"
+## Shashank
+default_og_image: /_images/iust.png
