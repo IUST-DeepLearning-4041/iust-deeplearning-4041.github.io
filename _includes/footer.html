@@ -1,14 +1,11 @@
-
 <footer class="site-footer">
-
   <div class="wrapper">
     <!--<script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d={{ site.clustrmaps }}&w=20"></script>-->
     <!--  <h2 class="footer-heading">{{ site.schoolname }}</h2> -->
     <div class="footer-col-wrapper">
       <div class="footer-col  footer-col-1" style="color:rgb(251, 251, 251)">
-        <p class="text"> {{ site.address | newline_to_br  }} </p>
+        <p class="text"> {{ site.address | newline_to_br }}</p>
       </div>
-
       <div class="footer-col  footer-col-2">
         <ul class="social-media-list">
           {% if site.github_username %}
@@ -16,49 +13,77 @@
           {% endif %}
 
           {% if site.twitter_username %}
-            <li>
-              <a href="https://twitter.com/{{ site.twitter_username }}">
-                <i class="fab fa-twitter" style="color:gray"></i> {{ site.twitter_username }}
-              </a>
-           </li>
+          <li>
+            <a href="https://twitter.com/{{ site.twitter_username }}">
+              <i class="fab fa-twitter" style="color:gray"></i>
+              {{ site.twitter_username }}
+            </a>
+          </li>
           {% endif %}
 
           {% if site.google_scholar_id %}
-            <li>
-              <a href="https://scholar.google.com/citations?user={{ site.google_scholar_id }}">
-              <i class="ai ai-google-scholar" style="color:gray"></i> {{ site.google_scholar_id }}
-              </a>
-            </li>
+          <li>
+            <a href="https://scholar.google.com/citations?user={{ site.google_scholar_id }}">
+              <i class="ai ai-google-scholar" style="color:gray"></i>
+              {{ site.google_scholar_id }}
+            </a>
+          </li>
           {% endif %}
 
           {% if site.orcid_id %}
-            <li>
-              <a href="https://orcid.org/{{ site.orcid_id }}">
-                <i class="ai ai-orcid" style="color:gray"></i> {{ site.orcid_id }}
-              </a>
-            </li>
+          <li>
+            <a href="https://orcid.org/{{ site.orcid_id }}">
+              <i class="ai ai-orcid" style="color:gray"></i>
+              {{ site.orcid_id }}
+            </a>
+          </li>
           {% endif %}
+
 
           {% if site.schoolurl %}
-            <li>
-              <a href="{{site.schoolurl}}">
-                <i class="fas fa-globe" style="color:rgb(241, 241, 239)"></i> {{site.schoolurl |  remove: "https://" | remove: "http://" | remove: "www." }}
-              </a>
-            </li>
+          <li>
+            <a href="{{ site.schoolurl }}">
+              <i class="fas fa-university" style="color:rgb(241, 241, 239)"></i> School Website
+            </a>
+          </li>
           {% endif %}
+          {% if site.telegram_url %}
+          <li>
+            <a href="{{ site.telegram_url }}">
+              <i class="fab fa-telegram" style="color:rgb(241, 241, 239)"></i> Telegram
+            </a>
+          </li>
+          {% endif %}
+          {% if site.quera_url %}
+          <li>
+            <a href="{{ site.quera_url }}">
+              {% include icons/quera.svg %}
+              Quera
+            </a>
+          </li>
+          {% endif %}
+          {% if site.google_sheets_url %}
+          <li>
+            <a href="{{ site.google_sheets_url }}">
+              {% include icons/google-sheets.svg %}
+              Google Sheets
+            </a>
+          </li>
+          {% endif %}
+
+
         </ul>
       </div>
-<!----> 
+      <!---->
       <div class="footer-col footer-col-3">
-          {% if site.enable_clustrmaps_icon and site.clustrmaps_id %}
-              <div id="clustrmaps-container">
-                  <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d={{ site.clustrmaps }}"></script>
-              </div>
-          {% endif %}    
+        {% if site.enable_clustrmaps_icon and site.clustrmaps_id %}
+        <div id="clustrmaps-container">
+          <script type="text/javascript" id="clstr_globe"
+            src="//clustrmaps.com/globe.js?d={{ site.clustrmaps }}"></script>
+        </div>
+        {% endif %}
       </div>
-<!---->
+      <!---->
     </div>
-
   </div>
-
 </footer>
